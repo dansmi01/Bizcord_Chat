@@ -1,3 +1,0 @@
-﻿<Project>
-  <Import Project="..\build\Bizcord.Web.props" />
-</Project>

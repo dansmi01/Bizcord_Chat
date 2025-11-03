@@ -70,7 +70,7 @@ public class MessageService : IMessageService
         };
     }
 
-    public Task<List<MessageDto>> GetByChannelAsync(int channelId, int take = 100)
+    public Task<List<MessageDTO>> GetByChannelAsync(int channelId, int take = 100)
     {
         throw new NotImplementedException();
     }
