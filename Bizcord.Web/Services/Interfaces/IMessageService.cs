@@ -8,5 +8,5 @@ namespace Bizcord.Web.Services.Implementations;
 public interface IMessageService
 {
     Task<Message> CreateAsync(int userId, int channelId, string content);
-    Task<List<MessageDto>> GetByChannelAsync(int channelId, int take = 100); 
+    Task<List<MessageDTO>> GetByChannelAsync(int channelId, int take = 100); 
 }
